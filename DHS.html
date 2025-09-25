@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+               .sub-header{
+   min-height: 80vh;
+    width: 100%;
+    background-image:linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7))
+    , url(Image/aboutlogo.jpg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+
+}
+
+
+nav{
+    display: flex;
+    padding: 2% 6%;
+    justify-content: space-between;
+    align-items:center ;
+}
+nav img{
+    width: 20%;
+    height: 20%;
+}
+
+.nav-link{
+
+    flex: 1;
+    text-align: right
+    ;
+}
+
+
+.nav-link ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 8px 12px;
+    position: relative;
+}
+
+.nav-link ul li::after{
+    content: '';
+    width: 0%;
+    height: 2px;
+    background-color: #f44366;
+    display: block;
+    margin: auto;
+}
+
+.nav-link ul li:hover::after{
+    width:100% ;
+}
+
+
+.nav-link ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    font-family: sans-serif;
+}
+
+.text-box{
+    width: 90%;
+    position: absolute;
+    color: white;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align:center ;
+}
+
+
+.text-box h1{
+    font-size: 50px;
+    margin-top: 170px;
+    text-align: center;
+    color: white;
+}
+
+.text-box p{
+    margin: 10px 0 40px;
+    font-size: 14px;
+    color: white;
+}
+
+
+        .text{
+            height: 100%;
+            width: 100%;
+            background-color: beige;
+        }
+        .main{
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+
+     <section class="sub-header">
+    <nav>
+        <a href="index.html"><img src="image/Logo.jpg" alt=""></a>
+        <div class="nav-link">
+            <ul>
+                    <li> <a href="index.html">Home</a></li>
+                    <li> <a href="about.html">About</a></li>
+                    <li> <a href="course.html">Course</a></li>
+                    <li> <a href="blog.html">Blog</a></li>
+                    <li> <a href="contacat.html">Contact</a></li>
+                </ul>
+        </div>
+    </nav>
+   <div class="text-box">
+            <h1>NS ORTHO   </h1>
+            <h2 >Orthopedic Implants & Instruments</h2>
+            <p>Using an adnavance quality scoring
+                Algorithm and Machine Learning, we ensure that
+                you recive more idas <br> from our top-qualities creatives.
+            </p>
+    </section>
+    <div>
+        <h1>NSORTHO</h1>
+        <div class="text">
+            <h1>DHS-DCS & Angle Plates</h1>
+            <h3>Locking DHS Plate</h3>
+            <h3>DHS Plate</h3>
+            <h3>Locking Trochanter Stabilizing Plate for DHS</h3>
+            <h3>Locking DCS Plate 95 Degree</h3>
+            <h3>DCS Plate 95 Degree</h3>
+            <h3>Condylar Plate 95 Degree</h3>
+            <h3>Angled Blade Plates 130 Degree</h3>
+    </div> <br> <br> <br>
+    <div class="main">
+     <center>   <img height="50%" width="80%" src="./image/dcs1.jpg" alt="">
+        <img height="50%" width="80%" src="./image/dcs2.jpg" alt=""><br>
+        <img height="50%" width="80%" src="./image/dcs3.jpg" alt="">
+        <img height="50%" width="80%" src="./image/dcs4.jpg" alt=""><br>
+        <img height="50%" width="80%" src="./image/dcs5.jpg" alt=""><br>
+        <img height="50%" width="80%" src="./image/dcs6.jpg" alt=""><br>
+        <img height="50%" width="80%" src="./image/dcs7.jpg" alt=""></center>
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,227 @@
+*{
+ margin: 0;
+ padding: 0;   
+}
+.header{
+    min-height: 100vh;
+    width: 100%;
+    background-image:linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7))
+    , url(Image/main.jpeg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+nav{
+    display: flex;
+    padding: 2% 6%;
+    justify-content: space-between;
+    align-items:center ;
+}
+nav img{
+    width: 20%;
+    height: 20%;
+}
+
+.nav-link{
+
+    flex: 1;
+    text-align: right
+    ;
+}
+
+.nav-link ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 8px 12px;
+    position: relative;
+}
+
+.nav-link ul li::after{
+    content: '';
+    width: 0%;
+    height: 2px;
+    background-color: #f44366;
+    display: block;
+    margin: auto;
+}
+
+.nav-link ul li:hover::after{
+    width:100% ;
+}
+
+
+.nav-link ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    font-family: sans-serif;
+}
+.course h1{
+    color:#2f0ae4;
+}
+
+
+/* text box  */
+.text-box{
+    width: 90%;
+    position: absolute;
+    color: white;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align:center ;
+}
+
+
+.text-box h1{
+    font-size: 50px;
+}
+
+.text-box p{
+    margin: 10px 0 40px;
+    font-size: 14px;
+    color: white;
+}
+.hero-btn{
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    border: 1px solid white;
+    font-size: 13px;
+    background: transparent;
+    position: relative;
+    cursor: pointer;
+}
+
+.hero-btn:hover{
+    border: 1px solid #f44366;
+    background-color: #f44366;
+    transition: 1s;
+}
+
+ .mrque{
+        
+        background-color: rgba(45, 34, 202, 0.218);
+            backdrop-filter: blur(3px);
+            overflow: auto;
+            scrollbar-width: none;
+            scroll-behavior: smooth;
+    }
+
+
+    .course{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 100px ;
+
+}
+
+h1{
+    font-size: 36px;
+    font-weight: 14px;
+    
+}
+
+
+ .Orthomain{
+        height: 100%;
+        width: 100%;
+       
+        background-color:thistle (45, 34, 202, 0.218);
+        
+            backdrop-filter: blur(3px);
+            overflow: auto;
+            scrollbar-width: none;
+            scroll-behavior: smooth;
+            padding-left: 10%;
+
+            
+        
+    }
+
+
+    
+/* ........Campus....  */
+
+.campus{
+    width: 100%;
+   
+    max-width: auto;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.campus-col{
+    flex-basis: 32%;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    position: relative;
+    overflow: hidden;
+}
+
+.campus-col img{
+    width: 100%;
+    
+    display: block;
+    
+
+}
+
+.layer {
+    background: transparent;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: 0.5s;
+}
+
+.layer:hover{
+
+    background: rgba(226,0,0,0.7);
+}
+
+.layer h3{
+    width: 100%;
+    font-weight: 500;
+    color: white;
+    font-size: 26px;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%);
+    position: absolute;
+    opacity: 0;
+    transition: 0.5s;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.layer:hover h3{
+    bottom:49% ;
+    opacity: 1;
+}
+
+    /* .......footer.....  */
+
+.footer{
+    width: 100%;
+    text-align: center;
+    padding: 30px 0;
+}
+
+.footer h2{
+    margin-bottom:  25px;
+    margin-top: 20px;
+    font-weight: 600;
+}
+
+.icons .fa-brands {
+    color: #f44366;
+    margin: 0,13px;
+    cursor: pointer;
+    padding: 18px 10px;
+    
+}
+
